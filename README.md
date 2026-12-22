@@ -64,5 +64,137 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-MobileBoost is a company surfaced via the API Evangelist harvest backlog (source: vc-portfolio; backed by y-combinator) and added to the network as a stub for full-pipeline profiling.
-- https://www.mobileboost.io/yc
+MobileBoost provides AI‑driven test automation for mobile applications, offering an AI SDET that writes, runs, and heals test code across iOS and Android. Their platform integrates with CI pipelines, enabling PR‑based testing on real devices, and includes a device cloud API and MCP server. Backed by Y Combinator, MobileBoost serves enterprises like Duolingo and Lyft, reducing manual regression testing by up to 70% and accelerating release cycles. The service includes documentation, quickstarts, and a blog with case studies and product comparisons.
+
+**Areas:** Company · AI · TestAutomation · Mobile · CI · SaaS
+
+## MobileBoost on APIs.io
+
+Everything profiled for MobileBoost is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/mobileboost/](https://apis.io/providers/mobileboost/)** — or go straight to one of the APIs or properties below.
+
+### APIs (7)
+
+- [MobileBoost Audit API](https://apis.io/apis/mobileboost/mobileboost-audit-api/) — The Audit API from MobileBoost, for audit.
+- [MobileBoost Builds API](https://apis.io/apis/mobileboost/mobileboost-builds-api/) — The Builds API from MobileBoost, for builds.
+- [MobileBoost Runs API](https://apis.io/apis/mobileboost/mobileboost-runs-api/) — The Runs API from MobileBoost, for runs.
+- [MobileBoost Settings API](https://apis.io/apis/mobileboost/mobileboost-settings-api/) — The Settings API from MobileBoost, for settings.
+- [MobileBoost Tests API](https://apis.io/apis/mobileboost/mobileboost-tests-api/) — The Tests API from MobileBoost, for tests.
+- [MobileBoost Upload Build API](https://apis.io/apis/mobileboost/mobileboost-uploadbuild-api/) — The UploadBuild API from MobileBoost, for uploadbuild.
+- [MobileBoost Usage API](https://apis.io/apis/mobileboost/mobileboost-usage-api/) — The Usage API from MobileBoost, for usage.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [MobileBoost Agentic Access](https://apis.io/agentic-access/mobileboost/mobileboost-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [Create](https://apis.io/schemas/mobileboost/mobileboost-create/)
+- [ExecuteTest](https://apis.io/schemas/mobileboost/mobileboost-execute-test/)
+- [GenerateTests](https://apis.io/schemas/mobileboost/mobileboost-generate-tests/)
+- [Test](https://apis.io/schemas/mobileboost/mobileboost-test/)
+- [Update](https://apis.io/schemas/mobileboost/mobileboost-update/)
+- [VisualDriftGroup](https://apis.io/schemas/mobileboost/mobileboost-visual-drift-group/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Mobileboost Context](https://apis.io/jsonld/mobileboost/mobileboost-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [MobileBoost API Rules](https://apis.io/rules/mobileboost/mobileboost-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [MobileBoost Authentication](https://apis.io/security/mobileboost/mobileboost-authentication/)
+- [MobileBoost Domain Security](https://apis.io/security/mobileboost/mobileboost-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.mobileboost.io)
+- [Documentation](https://docs.mobileboost.io/)
+- [Getting started](https://docs.mobileboost.io/ai-sdet/quickstart)
+- [API reference](https://docs.mobileboost.io/llms-full.txt)
+- [Changelog](https://docs.mobileboost.io/changelog)
+- [Blog](https://www.mobileboost.io/blog)
+
+## API Evangelist rating
+
+**Kin Score 47.6** — developing · rubric 0.42.1 · scored 2026-12-22
+
+| Facet | Score |
+|---|---|
+| Discoverability | 69.6 |
+| Contract quality | 66.6 |
+| Contract governance | 79.1 |
+| Operational transparency | 14.3 |
+| Developer ergonomics | 55.1 |
+| Access clarity | 10.6 |
+
+**Agent readiness 45.8** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | yes |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+
+**Regulatory alignment 11.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/mobileboost/](https://apis.io/providers/mobileboost/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for MobileBoost: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/mobileboost/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
